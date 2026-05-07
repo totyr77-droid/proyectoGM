@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portal GM</title>
+    <link rel="stylesheet" href="style/styles.css">
+  </head>
+  <body>
+    <main class="auth-shell">
+      <section class="auth-card" aria-label="Registro e ingreso">
+        <div class="auth-header">
+          <div class="brand-mark">GM</div>
+          <h1>Portal GM</h1>
+        </div>
+
+        <nav class="tabs" aria-label="Acciones de cuenta">
+          <button class="tab is-active" type="button" data-panel="login">Ingreso</button>
+          <button class="tab" type="button" data-panel="register">Registro</button>
+        </nav>
+
+        <div class="notice" id="notice" role="status" aria-live="polite"></div>
+
+        <form class="panel is-active" id="loginPanel" data-panel-content="login">
+          <h2>Ingresar</h2>
+          <label>
+            Correo electronico
+            <input name="email" type="email" autocomplete="email" required placeholder="nombre@email.com">
+          </label>
+          <label>
+            Contrasena
+            <input name="password" type="password" autocomplete="current-password" required placeholder="Tu contrasena">
+          </label>
+          <button class="primary-action" type="submit">Ingresar</button>
+        </form>
+
+        <form class="panel" id="registerPanel" data-panel-content="register">
+          <h2>Crear cuenta</h2>
+          <label>
+            Nombre completo
+            <input name="name" autocomplete="name" required placeholder="Ej: Sofia Martinez">
+          </label>
+          <label>
+            Correo electronico
+            <input name="email" type="email" autocomplete="email" required placeholder="nombre@email.com">
+          </label>
+          <label>
+            Contrasena
+            <input name="password" type="password" autocomplete="new-password" minlength="6" required placeholder="Minimo 6 caracteres">
+          </label>
+          <button class="primary-action" type="submit">Crear cuenta</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portal GM</title>
+    <link rel="stylesheet" href="style/styles.css">
+  </head>
+  <body>
+    <main class="dashboard-shell">
+      <header class="dashboard-topbar">
+        <div>
+          <p class="eyebrow">Portal GM</p>
+          <h1 id="welcomeTitle">Panel</h1>
+        </div>
+        <button class="ghost-action" id="logoutButton" type="button">Cerrar sesion</button>
+      </header>
+
+      <section class="status-panel" aria-label="Estado de conexion">
+        <div class="status-main">
+          <div>
+            <p class="eyebrow">Tu estado</p>
+            <h2 id="statusTitle">Fuera de linea</h2>
+          </div>
+          <button class="primary-action" id="toggleStatusButton" type="button">Ponerme en linea</button>
+        </div>
+
+        <div class="status-directory">
+          <div class="section-heading">
+            <h2>Estado de usuarios</h2>
+            <span id="userSummary" class="summary-pill">0 usuarios</span>
+          </div>
+          <div class="users-list" id="usersList"></div>
+        </div>
+      </section>
+
+      <section class="events-panel" aria-label="Eventos">
+        <p class="eyebrow">Actividad</p>
+        <h2>Eventos</h2>
+      </section>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
